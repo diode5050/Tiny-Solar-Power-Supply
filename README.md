@@ -1,4 +1,4 @@
-# Tiny Solar Power Supply – PCB Design
+# Tiny Solar Power Supply – PCB Design in KiCad
 
 This repository contains my PCB design for the **Tiny Solar Power Supply** circuit, originally designed by **Clemens Valens** and published in **Elektor Magazine**.
 
